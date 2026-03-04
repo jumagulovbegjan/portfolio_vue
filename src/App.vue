@@ -29,12 +29,10 @@ components: {
 html, body, #app {
   width: 100%;
   height: 100%;
-}
-
-
-body {
   overflow-y: auto;
 }
+
+
 
 
 </style>

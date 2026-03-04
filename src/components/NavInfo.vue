@@ -7,14 +7,13 @@
     </router-link>
       </div>
       <div 
-  class="nav_info-burger" 
-  :class="{active:burger}"
-  @click="burger = !burger"
->
+  class="nav_info-burger" @click="burger = !burger">
+  <span></span>
+  <span></span>
   <span></span>
 </div>
-    <ul class="nav_info-links" @click="burger = false">
-        <li v-for="link in links" :key="link.id">
+    <ul class="nav_info-links" style="top: 100px;" :class="{ active: burger }" @click="burger = false">
+        <li class="nav_info-link" v-for="link in links" :key="link.id">
            <router-link :to="link.url">{{ link.title }}</router-link>
         </li>
     </ul>
@@ -29,6 +28,7 @@
 export default {
   data(){
     return {
+      burger: false,
         links: [
          {title:'Home', url: '/', id:1},
            {title:'About', url: '/about', id:2},
@@ -36,8 +36,14 @@ export default {
                {title:'Skills', url: '/skills', id:4},
                  {title:'Contact', url: '/contact', id:5}
         ],
-        burger: false
+      
     }
+    
+  },
+  methods:{
+burgerToggle() {
+  this.burger = !this.burger;
+}
   }
 
 }
@@ -47,10 +53,11 @@ export default {
  .nav_info {
     width: 100%;
   height: 100px;
-  position: relative;
+  top: 0;
+  position: fixed;
   z-index: 100;
   background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(2px);
+  backdrop-filter: blur(3px);
     border: 1px solid rgba(255, 255, 255, 0.3);
   color: white;
   padding: 10px;
@@ -65,27 +72,6 @@ export default {
     flex-direction: column;
     gap: 5px;
     cursor: pointer;
-     &.active span{
-                transform: scale(0);
-            }
-            &.active::before{
-                transform: rotate(45deg);
-                top: 9px;
-            }
-            &.active::after{
-                transform: rotate(-45deg);
-                bottom: 9px;
-            }
-             &::before,
-            &::after{
-                content: '';
-                background-color: white;
-                position: absolute;
-                width: 100%;
-                height: 2px;
-                left: 0;
-                transition: .2s;
-            }
     span {
       width: 25px;
       height: 3px;
@@ -100,18 +86,12 @@ export default {
     gap: 40px;
     list-style: none; 
   }
-  &-links.active {
-    display: flex;
-    flex-direction: column;
-    top: 100%;
-    position: absolute;
-    right: 0;
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(2px);
-      border: 1px solid rgba(255, 255, 255, 0.3);
-    padding: 10px;
-  }
-
+  .nav_info-links {
+   right: -100%;
+}
+&-links.active {
+  right: 0;
+}
 
   a {
     text-decoration: none;
@@ -124,30 +104,60 @@ export default {
     font-size: 20px;
   }
 
-  @media (max-width: 768px) {
-    &-links{
-      display: flex;
+ 
+}
+@media (max-width: 768px) {
+  .nav_info {
+
+    &-links {
+      top: 200px;
+      min-width: 340px;
+      border-radius: 7px;
+      position: absolute;
+      top: 70px;
+      right: -100%;
       flex-direction: column;
-     top: 100%;
-     position: absolute;
-      
-      right: 0;
-      
-    }
-    &-burger {
       display: flex;
-  position: absolute;
-      right: 20px;
-      
+      justify-content: center;
+      background: rgba(14, 14, 16, 0.7);
+      border: 1px solid rgba(148, 146, 146, 0.3);
+      backdrop-filter: blur(5px);
+      width: 200px;
+      padding: 20px;
+      transition: 0.3s;
     }
 
-  
-  }
-  @media (max-width: 500px) {
-    &-part{
-      width: 100%;
+    &-link {
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
     }
-    
+
+    &-links.active {
+      right: 0;
+    }
+
+    &-burger {
+      display: flex;
+      position: absolute;
+      right: 20px;
+    }
+  }
+}
+
+@media (max-width: 340px) {
+  .nav_info {
+
+    &-links {
+      top: 100px;
+      min-width: 200px;
+    }
+
+    &-link {
+      font-size: 16px;
+      display: flex;
+      justify-content: center;
+    }
   }
 }
 

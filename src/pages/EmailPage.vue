@@ -23,55 +23,22 @@
 </template>
 
 <script>
-import emailjs from 'emailjs-com';
+
 
 export default {
   data() {
-    return {
-      name: "",
-      email: "",
-      message: ""
-    }
+   
   },
 
-  methods: {
-    submitForm() {
-      if (!this.name || !this.email || !this.message) {
-        alert("Iltimos, barcha maydonlarni to‘ldiring!");
-        return;
-      }
-
-      // EmailJS yuborish
-      emailjs.send(
-        'YOUR_SERVICE_ID',      // EmailJS dashboarddagi service ID
-        'YOUR_TEMPLATE_ID',     // EmailJS dashboarddagi template ID
-        {
-          name: this.name,
-          email: this.email,
-          message: this.message
-        },
-        'YOUR_PUBLIC_KEY'       // EmailJS dashboarddagi User ID / Public Key
-      )
-      .then((response) => {
-        console.log("SUCCESS!", response.status, response.text);
-        alert("Xabar yuborildi!");
-        // form maydonlarini tozalash
-        this.name = "";
-        this.email = "";
-        this.message = "";
-      })
-      .catch((err) => {
-        console.error("FAILED...", err);
-        alert("Xatolik yuz berdi. Iltimos, keyinroq urinib ko‘ring.");
-      });
-    }
-  }
+ 
 }
 </script>
 
 <style>
 .contact-form {
-  max-width: 500px;
+  max-width: 700px;
+  position: relative;
+  top: 100px;
   margin: 50px auto;
   padding: 20px;
   border: 1px solid #ccc;
@@ -95,4 +62,10 @@ export default {
   padding: 10px 20px;
   cursor: pointer;
 }
+@media (max-width: 320px) {
+  .contact-form {
+    width: 90%;
+    padding: 10px;    
+  
+}}
 </style>

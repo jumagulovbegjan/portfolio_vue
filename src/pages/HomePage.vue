@@ -45,6 +45,8 @@ export default {
   margin: 0 auto;
 }
 .info_title{
+  position: absolute;
+  top: 90px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -154,7 +156,49 @@ height: 300px;
   width: 35px;
 }
 .info_title{
-  height: 25vh;
+  height: 55vh;
+  display: flex;
+  align-items: center;
 }
+}
+@media (max-width: 514px) {
+  .title{
+    font-size: 37px;
+    text-align: center;
+  }
+  .imagess{
+    width: 45px;
+  }
+  
+}
+@media (max-width: 445px) {
+ .title{
+    font-size: 30px;
+    text-align: center;
+  }
+  .text{
+    font-size: 20px;
+    text-align: center;
+  }
+  
+}
+@media (max-width: 415px) {
+ .cart_info{
+    width: 350px;
+    font-size: 25px;
+  }
+  .imagess{
+    width: 40px;
+  }
+
+  
+}
+@media (max-width: 320px) {
+  .cart_info{
+    width: 300px;
+  }
+  .imagess{
+    width: 35px;
+  }
 }
 </style>

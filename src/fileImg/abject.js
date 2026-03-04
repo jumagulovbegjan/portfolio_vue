@@ -18,13 +18,19 @@ const abject = [
     {
         id:3,
         title:"Adidas",
-        text: "technology: Vue, Scss"
+        text: "technology: Vue, Scss",
+        img: require('@/assets/img/adidas.png'),
+        link: "https://adidasvue.vercel.app/",
+        git:"https://github.com/jumagulovbegjan/adidas_vue"
 
     },
     {
         id:4,
         title:"Burger",
         text: "technology: Html, Css, JavaScript",
+        img: require('@/assets/img/burger.png'),
+        link: "https://jumagulovbegjan.github.io/burger/",
+        git: "https://github.com/jumagulovbegjan/burger"
     }
 ]
 export default abject;

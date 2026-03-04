@@ -2,7 +2,7 @@
 <main class="main">
     <div class="skills_info">
         <div class="skills_info-cart" v-for="item in cart" :key="item.id">
-          <img  style="width: 150px; height: 150px;" :src="item.img" alt="">
+          <img class="img_photo" style="width: 150px; height: 150px;" :src="item.img" alt="">
           <h2>{{ item.name }}</h2>
         </div>
     </div>
@@ -27,6 +27,8 @@ data(){
     gap: 20px;
     padding: 30px;
     color: white;
+    position: relative;
+    top: 100px;
 
     &-cart{
         display: flex;
@@ -57,5 +59,71 @@ box-shadow:  0 0 10px rgba(255,255,255,0.3),
     transform: translateY(0);
   }
 }
+@media (max-width:655px ){
+    .skills_info{
+        grid-template-columns: repeat(2, 1fr);
+        &-cart{
+            width: 280px;
+            margin: 0 auto;
+        }
+    }
+}
+@media (max-width: 570px) {
+    .skills_info{
+        grid-template-columns: repeat(2, 1fr);
+        &-cart{
+            width: 250px;
+            margin: 0 auto;
+        }
+    }
+}
+@media (max-width: 520px) {
+    .skills_info{
+        grid-template-columns: repeat(2, 1fr);
+        &-cart{
+            width: 220px;
+            margin: 0 auto;
+        }
+        
+    }
+}
+@media (max-width: 470px) {
+    .skills_info{
+        grid-template-columns: repeat(2, 1fr);
+        &-cart{
+            width: 200px;
+            margin: 0 auto;
+        }
+    }
+    
+}
+@media (max-width: 420px) {
+    .skills_info{
+        grid-template-columns: repeat(1, 1fr);
+        &-cart{
+            width: 300px;
+            margin: 0 auto;
+        }
+        .img_photo{
+            width: 120px;
+            height: 120px;
+        }
+    }
+    
+}
+@media (max-width: 320px) {
+    .skills_info{
+        grid-template-columns: repeat(1, 1fr);
+        &-cart{
+            width: 250px;
+            margin: 0 auto;
+        }
+        .img_photo{
+            width: 100px;
+            height: 100px;
+        }
+    }
+}
+
 
 </style>

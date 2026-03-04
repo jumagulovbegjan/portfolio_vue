@@ -48,6 +48,8 @@ export default {
 
 .abount_info{
   width: 100%;
+  position: relative;
+  top: 100px;
   min-height: 90vh;
   display: flex;
   justify-content: center;
@@ -61,7 +63,7 @@ export default {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap: 10px;
   font-size: 28px;
   background: rgba(50, 50, 72, 0.2);
     border: 1px solid rgba(148, 146, 146, 0.3);
@@ -87,5 +89,77 @@ export default {
   gap: 50px;
   padding: 20px 0;
 }
+}
+
+@media (max-width: 750px) {
+  .abount_info{
+    &-part{
+      width: 600px;
+      font-size: 20px;
+    }
+    &-experience{
+      padding: 20px;
+      font-size: 14px;
+      text-align: center;
+      gap: 34px;
+    }
+  }
+  
+}
+@media (max-width: 626px) {
+  .abount_info{
+    &-part{
+      width: 510px;
+      font-size: 18px;
+    }
+    &-experience{
+      padding: 20px;
+      font-size: 12px;
+      text-align: center;
+      gap: 20px;
+    }
+  }
+
+}
+@media (max-width: 527px){
+  .abount_info{
+    &-part{
+      width: 470px;
+      font-size: 18px;
+    }
+    &-experience{
+      padding: 20px;
+      font-size: 12px;
+      text-align: center;
+    }
+  }
+}
+@media (max-width: 478px){
+  .abount_info{
+    &-part{
+      width: 400px;
+      font-size: 18px;
+    }
+    &-experience{
+      padding: 20px;
+      font-size: 12px;
+      text-align: center;
+  
+}}}
+@media (max-width:360px) {
+  .abount_info{
+    &-part{
+    width: 300px;
+      font-size: 20px;
+     
+    }
+    &-experience{
+      padding: 20px;
+      font-size: 14px;
+      text-align: center;
+      gap: 34px;
+    }
+  }
+  
 }
 </style>

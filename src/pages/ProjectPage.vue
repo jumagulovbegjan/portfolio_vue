@@ -29,10 +29,13 @@ export default {
 
 <style lang="scss">
 .project_info{
+ position: relative;
+  top: 100px;
   width: 100%;
   min-height: 100vh;
   padding: 30px ;
   &-part{
+    
     display: grid;
   grid-template-columns: repeat(4, 1fr);
   
@@ -79,6 +82,114 @@ export default {
   transition: 0.5s;
   box-shadow: 0 0 15px rgba(255,255,255,0.4);
   }
+  @media (max-width: 768px) {
+    .project_info{
 
+      &-part{
+         display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 16px;
+     justify-content: center;
+      }
+    }
+  }
+  @media (max-width: 635px) 
+  {
+    .project_info{
+      &-part{
+         display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 16px;
+     justify-content: center;
+      }
+      &-cart{
+        width: 290px;
+      }
+    }
+    
+  }
+  @media (max-width: 590px) {
+    .project_info{
+      &-part{
+         display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 16px;
+     justify-content: center;
+      }
+      &-cart{
+        width: 260px;
+      }
+    }
+    
+  }
+  @media (max-width: 475px) {
+    .project_info{
+      &-part{
+         display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 16px;
+     justify-content: center;
+      }
+      &-cart{
+        width: 200px;
+      }
+    }
+    
+  }
+   @media (max-width: 450px) {
+    .project_info{
+      &-part{
+         display: grid;
+     grid-template-columns: repeat(1, 1fr);
+     gap: 16px;
+     justify-content: center;
+      }
+        &-cart{
+          width: 390px;
+        }
+    }
+    
+  }
+  @media (max-width: 420px) {
+    .project_info{
+      &-part{
+         display: grid;
+     grid-template-columns: repeat(1, 1fr);
+     gap: 16px;
+     justify-content: center;
+      }
+       &-cart{
+            width: 345px;
+          }
+    }
+     
+    
+  }
+  @media (max-width: 380px) {
+    .project_info{
+      &-part{
+         display: grid;
+     grid-template-columns: repeat(1, 1fr);
+     gap: 16px;
+     justify-content: center;
+      }
+       &-cart{
+      width: 300px;
+    }
+    }
+   
+    
+  }
+@media (max-width: 360px) {
+  .project_info{
+    
+    &-part{
+      padding: 0 0 30px 0;
+     display: grid;
+     grid-template-columns: repeat(1, 1fr);
+    }
+  }
+  
+}
 }
 </style>

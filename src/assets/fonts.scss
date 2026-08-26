@@ -1,5 +1,6 @@
 h1, h2, h3, p, li {
   font-family: 'Playfair', serif;
+   font-weight: 650;
 }
 
 body {
@@ -7,12 +8,19 @@ body {
    font-family: 'Inter', sans-serif;
 }
 @font-face {
-  font-family: 'Playfair';
-  src: url('@/assets/fonts/PlayfairDisplay-Regular.ttf') format('truetype');
+  font-family: "Playfair";
+  src: url("./assets/fonts/PlayfairDisplay-Regular.ttf");
   font-weight: 400;
 }
+
 @font-face {
-  font-family: 'Playfair';
-  src: url('@/assets/fonts/PlayfairDisplay-Bold.ttf') format('truetype');
+  font-family: "Playfair";
+  src: url("./assets/fonts/PlayfairDisplay-Bold.ttf");
   font-weight: 700;
+}
+
+@font-face {
+  font-family: "Playfair";
+  src: url("./assets/fonts/PlayfairDisplay-Black.ttf");
+  font-weight: 900;
 }

@@ -1,71 +1,67 @@
 <template>
-  <div class="contact-form">
-    <h2>Contact Me</h2>
-    <form @submit.prevent="submitForm">
-      <div>
-        <label for="name">Name:</label>
-        <input type="text" id="name" v-model="name" required />
+  <main class="main">
+    <div class="email_info">
+      <div class="email_info-part">
+        <input type="text" placeholder="name">
+        <input type="text" placeholder="message">
+        <input type="email" placeholder="email">
+       <a
+  href="https://mail.google.com/mail/?view=cm&fs=1&to=jumagulovbegjan220@gmail.com"
+  target="_blank"
+>
+  Send
+</a>
       </div>
+    </div>
+  </main>
 
-      <div>
-        <label for="email">Email:</label>
-        <input type="email" id="email" v-model="email" required />
-      </div>
-
-      <div>
-        <label for="message">Message:</label>
-        <textarea id="message" v-model="message" required></textarea>
-      </div>
-
-      <button type="submit">Send</button>
-    </form>
-  </div>
 </template>
 
 <script>
-
-
 export default {
-  data() {
-   
-  },
 
- 
 }
 </script>
 
-<style>
-.contact-form {
-  max-width: 700px;
-  position: relative;
-  top: 100px;
-  margin: 50px auto;
-  padding: 20px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-}
-.contact-form div {
-  margin-bottom: 15px;
-}
-.contact-form label {
-  display: block;
-  margin-bottom: 5px;
-  font-weight: bold;
-}
-.contact-form input,
-.contact-form textarea {
+<style lang="scss">
+.email_info{
   width: 100%;
-  padding: 8px;
-  box-sizing: border-box;
+  min-height: 100vh;
+  position: relative;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  top: 100px;
+  &-part{
+    border-radius: 10px;
+     border: 1px solid rgba(255, 255, 255, 0.3);
+     background: rgba(50, 50, 72, 0.2);
+    padding: 20px;
+    width: 500px;
+    height: 300px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+  flex-direction: column;
+   a{
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   text-decoration: none;
+   color: white;
+   border-radius: 5px;
+    background: rgba(250, 250, 250, 0.3);
+
+
+   }
+input{
+  height: 40px;
+  border-radius: 5px;
+
 }
-.contact-form button {
-  padding: 10px 20px;
-  cursor: pointer;
+  }
 }
-@media (max-width: 320px) {
-  .contact-form {
-    width: 90%;
-    padding: 10px;    
-  
-}}
+
+
 </style>

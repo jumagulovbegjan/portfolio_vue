@@ -20,16 +20,15 @@
         <div class="abount_info-experience">
          <div class="experiencee">
           <h2>1+</h2>
-          <p>Years Learning</p>
+          <p>Yrs. Learning</p>
          </div>
          <div class="experiencee">
           <h2>4+</h2>
           <p>Projects</p>
          </div>
           <div class="experiencee">
-            <h2>7+</h2>
-            <p>Technologies</p>
-         
+            <h2>9+</h2>
+            <p>Tech.</p>
         </div>
      
       </div>
@@ -161,5 +160,20 @@ export default {
     }
   }
   
+}
+@media (max-width:320px){
+   .abount_info{
+    &-part{
+    width: 250px;
+      font-size: 20px;
+     
+    }
+    &-experience{
+      padding: 20px;
+      font-size: 14px;
+      text-align: center;
+      gap: 34px;
+    }
+  }
 }
 </style>

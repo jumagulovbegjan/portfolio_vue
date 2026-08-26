@@ -27,7 +27,7 @@ const skills =[
     {
         id:6,
         img: require('@/assets/img/scss.svg'),
-        name: "Scss"
+        name: "Sass"
     },
     {
       id:7,
@@ -43,7 +43,14 @@ const skills =[
         id:9,
         img: require('@/assets/img/next.svg'),
         name: "Next.js"
+    },
+    {
+        id:10,
+        img:require('@/assets/img/node.svg'),
+        name:"Node js"
     }
+
+
 
 ]
 export default skills;

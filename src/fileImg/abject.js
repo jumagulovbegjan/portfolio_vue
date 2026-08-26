@@ -1,36 +1,37 @@
 const abject = [
+
     {
         id:1,
-        title: "Totembo",
-        text: "technology: Html, Css, JavaScript",
-        img: require('@/assets/img/totembo.png'),
-        link: "https://jumagulovbegjan.github.io/begi/",
-        git: "https://github.com/jumagulovbegjan/vue-cinema"
-    },
-    {
-        id:2,
         title: "Cinema",
         text: "technology:  Html, Css,",
         img: require('@/assets/img/project.png'),
         link: "https://jumagulovbegjan.github.io/vue-cinema/",
-        git:"https://github.com/jumagulovbegjan/begi"
+        git: "https://github.com/jumagulovbegjan/vue-cinema"
     },
+ 
     {
-        id:3,
-        title:"Adidas",
-        text: "technology: Vue, Scss",
-        img: require('@/assets/img/adidas.png'),
-        link: "https://adidasvue.vercel.app/",
-        git:"https://github.com/jumagulovbegjan/adidas_vue"
-
-    },
-    {
-        id:4,
+        id:2,
         title:"Burger",
         text: "technology: Html, Css, JavaScript",
         img: require('@/assets/img/burger.png'),
         link: "https://jumagulovbegjan.github.io/burger/",
         git: "https://github.com/jumagulovbegjan/burger"
+    },
+    {
+        id:3,
+        title:"VibeWeather",
+        text:"technology: Html, Css, JavaScript",
+        img:require('@/assets/img/image.png'),
+        link:"https://jumagulovbegjan.github.io/vibeWeather/",
+        git:"https://github.com/jumagulovbegjan/vibeWeather"
+    },
+
+    {
+        id:4,
+        title:"AFRASIAB",
+        img:require('@/assets/img/img.png'),
+        link:"https://afrasiab-university-indol.vercel.app",
+        git:"https://github.com/jumagulovbegjan/AFRASIAB-UNIVERSITY"
     }
 ]
 export default abject;

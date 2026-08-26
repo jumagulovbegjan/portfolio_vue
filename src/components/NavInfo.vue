@@ -1,23 +1,22 @@
 <template>
  <nav class="nav_info">
-    <div class="nav_info-part">
-      <div class="nav_info-logo">
-          <router-link class="link" to="/">
-        <h1>&lt;/&gt;</h1>
-    </router-link>
-      </div>
-      <div 
+<div class="nav_info-part">
+<div class="nav_info-logo">
+<router-link class="link" to="/">
+<h1>&lt;/&gt;</h1>
+</router-link>
+</div>
+<div 
   class="nav_info-burger" @click="burger = !burger">
-  <span></span>
-  <span></span>
-  <span></span>
+<span></span>
+<span></span>
+<span></span>
 </div>
     <ul class="nav_info-links" style="top: 100px;" :class="{ active: burger }" @click="burger = false">
         <li class="nav_info-link" v-for="link in links" :key="link.id">
            <router-link :to="link.url">{{ link.title }}</router-link>
         </li>
     </ul>
-    
     </div>
  </nav>
 </template>
@@ -31,10 +30,10 @@ export default {
       burger: false,
         links: [
          {title:'Home', url: '/', id:1},
-           {title:'About', url: '/about', id:2},
-             {title:'Project', url: '/project', id:3},
-               {title:'Skills', url: '/skills', id:4},
-                 {title:'Contact', url: '/contact', id:5}
+        {title:'About', url: '/about', id:2},
+        {title:'Project', url: '/project', id:3},
+         {title:'Skills', url: '/skills', id:4},
+         {title:'Contact', url: '/contact', id:5}
         ],
       
     }
